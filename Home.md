@@ -9,7 +9,7 @@ The key aspects from the "Google Perfect Teams" article include:
 -- Can spot non-verbal cues if someone isn't feeling comfortable
 -- Can encourage reluctant people to participate
 
-- Conversational turn-taking
+- [[Conversational turn-taking|conversationTurn]]
 -- Everyone gets a chance to speak & participate equally
 
 Which of the above aspects can most easily be "gamified?"
