@@ -1,0 +1,1 @@
+Conversational Turn-taking encourages every member of the group to participate equitably. That doesn't mean that everyone must speak the exact same amount, but that everyone feels that they have adequately expressed their point of view.
